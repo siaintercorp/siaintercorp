@@ -1,0 +1,17 @@
+SIA INTERCORP GROUP — Prototipo web
+====================================
+
+Archivos:
+- index.html: página web responsive, autónoma (incluye el logotipo incrustado).
+- logo-sia-intercorp.webp: archivo original del logotipo.
+
+Para visualizar:
+1. Descomprime el ZIP.
+2. Abre index.html en Chrome, Edge o Firefox.
+
+Antes de publicar:
+- Confirmar las líneas reales de productos y servicios.
+- Agregar teléfono, WhatsApp, correo, dirección y redes oficiales.
+- Reemplazar las tarjetas de ejemplo por fotografías, marcas, fichas y códigos reales.
+- Conectar el formulario a un correo, CRM o WhatsApp.
+- Contratar/configurar dominio y hosting.
